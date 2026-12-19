@@ -194,7 +194,7 @@ Tested headlessly (Chromium + SwiftShader) by driving the real page over `file:/
 
 - **Load**: zero console errors or warnings, zero external requests, ready in
   software WebGL; 11 requests total (document, CSS, three.min.js, asset bundle,
-  5 scripts, 3 fonts — all local).
+  4 scripts, 3 fonts — all local).
 - **Interactions**: gait buttons and `W`/`S`/`1`–`5`, `A`/`D` steering, jump
   (apex height, dust, landing), treat flow (carrot visible → taken → chewed →
   toast + bond), click-to-pet (vs. drag-to-orbit), bond levels and hearts, coat
@@ -206,6 +206,18 @@ Tested headlessly (Chromium + SwiftShader) by driving the real page over `file:/
   sheet, touch steering, tap-to-pet, pinch zoom, touch orbit, help modal fits),
   window resizing without overflow.
 - **Performance** (real GPU expected): ~640k triangles, ~50 draw calls, 12 textures.
+
+## Deployment
+
+Hosted on GitHub Pages straight from the `main` branch (`.nojekyll`, no build step):
+**https://dipanshuambilkar03.github.io/equus-juniper/**. Pushing to `main` redeploys
+automatically. `index.html` carries canonical, Open Graph and Twitter card tags
+pointing at `assets/og.jpg` (the 1200×630 share card).
+
+The deployed URL was re-verified headlessly over HTTPS: 11 same-origin requests,
+zero console errors/warnings, zero failed requests; desktop and mobile layouts,
+gait keys and buttons, jump, click-to-pet vs. drag-to-orbit, carrot flow,
+coat/mood/camera switching, keyboard shortcuts, reset and the mobile sheet.
 
 ## Credits & licences
 
